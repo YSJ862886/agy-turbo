@@ -1,0 +1,31 @@
+{
+  "name": "agy-turbo",
+  "version": "1.3.0",
+  "description": "Zero-dependency local accelerator & async background job scheduler for Google Antigravity",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/YSJ862886/agy-turbo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YSJ862886/agy-turbo.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "agy-turbo": "./dist/cli.mjs"
+  },
+  "scripts": {
+    "test": "node tests/test.mjs",
+    "bench": "node dist/benchmark.mjs",
+    "doctor": "node scripts/install.mjs doctor"
+  },
+  "keywords": [
+    "antigravity",
+    "mcp",
+    "ripgrep",
+    "fsevents",
+    "performance",
+    "scheduler"
+  ]
+}

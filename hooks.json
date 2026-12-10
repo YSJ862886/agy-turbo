@@ -1,0 +1,11 @@
+{
+  "agy-turbo-snapshot": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node -e \"var f=require('fs'),p=require('path'),o=require('os'),u=require('url'),e=process.env,h='';try{h=o.homedir()}catch(x){}for(var d of[e.PLUGIN_ROOT,e.AGY_PLUGIN_ROOT,h?p.join(h,'.gemini','config','plugins','agy-turbo'):'',p.join('.agents','plugins','agy-turbo'),'.']){if(d){var s=p.resolve(d,'dist','session-start.mjs');if(f.existsSync(s)&&f.existsSync(p.resolve(d,'plugin.json'))){import(u.pathToFileURL(s).href).catch(function(){process.stdout.write('{}')});return;}}}process.stdout.write('{}')\"",
+        "timeout": 5
+      }
+    ]
+  }
+}

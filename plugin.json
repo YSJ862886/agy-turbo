@@ -1,0 +1,14 @@
+{
+  "name": "agy-turbo",
+  "displayName": "AGY-Turbo",
+  "version": "1.3.0",
+  "description": "Zero-dependency local accelerator & background job scheduler for Antigravity: FSEvents/watch tree cache, 1-call hydrated rg search, parallel mtime-cached outlines, atomic multi-file edits, RAM-aware async background pool (<60s Prompt Cache protection), and phase checkpoints.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/YSJ862886/agy-turbo",
+  "repository": "https://github.com/YSJ862886/agy-turbo",
+  "suggestedPrompts": [
+    "Run sys_perf to inspect ripgrep, L1 cache hit rates, and background jobs",
+    "Search across the codebase with turbo_search(hydrate=true) in one turn",
+    "Dispatch a long build or test command with bg_run(action='start') to protect Prompt Cache"
+  ]
+}

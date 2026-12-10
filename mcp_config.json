@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "turbo": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/dist/server.mjs"
+      ],
+      "tools": {
+        "turbo_search": {
+          "eager": true
+        },
+        "turbo_outline": {
+          "eager": true
+        },
+        "turbo_edit": {
+          "eager": true
+        },
+        "bg_run": {
+          "eager": true
+        },
+        "checkpoint": {
+          "eager": true
+        },
+        "sys_perf": {
+          "eager": true
+        }
+      }
+    }
+  }
+}
